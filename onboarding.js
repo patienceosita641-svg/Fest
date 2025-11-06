@@ -61,4 +61,23 @@ document.addEventListener('DOMContentLoaded', () => {
         const re = /^\+?[1-9]\d{1,14}$/;
         return re.test(String(phone));
     }
+
+    const loginForm = document.getElementById('login-form');
+    if (loginForm) {
+        loginForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            const emailPhone = document.getElementById('email-phone').value;
+            const pin = document.getElementById('pin').value;
+
+            if (!emailPhone) {
+                alert('Please enter your email or phone number.');
+                return;
+            }
+
+            // In a real application, you would send this data to a server for authentication.
+            // For now, we'll just log it to the console and redirect to the dashboard.
+            console.log('Login successful!', { emailPhone, pin });
+            window.location.href = 'dashboard.html';
+        });
+    }
 });

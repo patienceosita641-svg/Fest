@@ -87,8 +87,8 @@ p {
     box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
 }
 
-/* Signup Form Styles */
-#signup-form {
+/* Form Styles */
+#signup-form, #login-form {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
@@ -154,8 +154,30 @@ p {
     font-size: 1rem;
 }
 
-.login-link a {
+.login-link a, .signup-link a, .forgot-password-link a {
     color: var(--primary-color);
     text-decoration: none;
     font-weight: 600;
+}
+
+.signup-link, .forgot-password-link {
+    margin-top: 1rem;
+    font-size: 1rem;
+}
+
+.ai-verify-button {
+    background: var(--info-color);
+    color: white;
+    width: 100%;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: var(--transition);
+    border: none;
+}
+
+.ai-verify-button:hover {
+    background: #138496;
 }
